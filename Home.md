@@ -5,7 +5,9 @@ Game format/Scoring system:
 - Bosses spawn at set intervals - can make this happen quicker by typing better (so do it on points?).
 
 Boss/enemy ideas
+- Bosses have long phrases, combined of multiple words
 - Backwards typing?
+- Upside-down phrase?
 - Reveal one letter of the phrase at a time?
 - Multiple phrases at once but only have to type one?
 
