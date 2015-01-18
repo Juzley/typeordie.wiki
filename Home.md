@@ -18,3 +18,6 @@ Things to do:
 - Tidy up exception handling.
 - Combine words to get longer phrases.
 - Clear enemies when player loses a life.
+
+Bugs:
+- Words you can't type (accents?)
