@@ -15,3 +15,4 @@ Things to do:
 - Implement game format.
 - Tidy up exception handling.
 - Combine words to get longer phrases.
+- Clear enemies when player loses a life.
