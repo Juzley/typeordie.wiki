@@ -10,7 +10,6 @@ Boss/enemy ideas
 - Upside-down phrase?
 - Reveal one letter of the phrase at a time?
 - Multiple phrases at once but only have to type one?
-- Boss constantly approaching, gets knocked back by typing.
 
 Things to do:
 - Add more bosses, enemies and waves.
